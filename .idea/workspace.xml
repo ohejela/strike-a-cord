@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1fd93229-8f15-42ff-8e43-02f858a42a4c" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2nwXbtWejbqqVHdIcNCiHBkCbow" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.about.html.executor": "Run",
+    "JavaScript Debug.classes.html.executor": "Run",
+    "JavaScript Debug.contact.html.executor": "Run",
+    "JavaScript Debug.index.html.executor": "Run",
+    "JavaScript Debug.instructors.html.executor": "Run",
+    "JavaScript Debug.lessons.html.executor": "Run",
+    "JavaScript Debug.nutrition.html.executor": "Run",
+    "JavaScript Debug.rentals.html.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "disable.download.node.interpreter.editor.notification": "true",
+    "last_opened_file_path": "C:/Users/Owner/Documents/networking lab",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Owner\Documents\web design class\strike a chord\music" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Owner\Documents\web design class\ForwardFitnessClub\media" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-410509235cf1-JavaScript-WS-242.20224.426" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1fd93229-8f15-42ff-8e43-02f858a42a4c" name="Changes" comment="" />
+      <created>1729885186471</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1729885186471</updated>
+      <workItem from="1729885187498" duration="815000" />
+      <workItem from="1729950688166" duration="632000" />
+      <workItem from="1730157844967" duration="4606000" />
+      <workItem from="1730314181214" duration="3851000" />
+      <workItem from="1730749444714" duration="6918000" />
+      <workItem from="1730924043138" duration="1289000" />
+      <workItem from="1730993899739" duration="4320000" />
+      <workItem from="1731528011650" duration="2100000" />
+      <workItem from="1732158144421" duration="9261000" />
+      <workItem from="1733334972269" duration="26000" />
+      <workItem from="1734376247890" duration="751000" />
+      <workItem from="1734410902832" duration="348000" />
+      <workItem from="1743434130306" duration="614000" />
+      <workItem from="1744050059033" duration="769000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
